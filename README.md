@@ -14,7 +14,7 @@
 
 ## Active Development & Roadmap
 
-`fmparser` is currently in **active development** and considered a **first beta version**.
+`fmparser` is still in **development** and considered a **first beta version**.
 The tool is still being tested and some features are **work in progress**.  
 
 For detailed information, see the [Roadmap](ROADMAP.md).
